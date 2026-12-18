@@ -36,7 +36,7 @@ A workflow at `.github/workflows/pages.yml` publishes `docs/` on every push to
 2. In the repository: **Settings -> Pages -> Build and deployment -> Source ->
    GitHub Actions**.
 3. The workflow runs and your site goes live at
-   `https://AsutoshaNanda.github.io/kaggle-replays/`.
+   `https://AsutoshaNanda.github.io/Kaggle-Replays/`.
 
 To use your own domain (for example `kaggle-replays.com`):
 

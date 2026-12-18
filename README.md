@@ -210,8 +210,8 @@ Secrets and per-user data (`auth.json`, `request.txt`, every `.env`, `sessions/`
 1. Clone the repository.
 
    ```bash
-   git clone https://github.com/AsutoshaNanda/kaggle-replays.git
-   cd kaggle-replays
+   git clone https://github.com/AsutoshaNanda/Kaggle-Replays.git
+   cd Kaggle-Replays
    ```
 
 2. Create the MySQL database and a user (adjust the password).

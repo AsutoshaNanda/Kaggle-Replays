@@ -42,8 +42,8 @@ Caddy will obtain HTTPS certificates for both automatically once these resolve.
 2. **Clone the repository** on the server:
 
    ```bash
-   git clone https://github.com/AsutoshaNanda/kaggle-replays.git
-   cd kaggle-replays/deploy
+   git clone https://github.com/AsutoshaNanda/Kaggle-Replays.git
+   cd Kaggle-Replays/deploy
    ```
 
 3. **Configure environment**:
