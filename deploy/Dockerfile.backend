@@ -8,11 +8,9 @@ ENV PYTHONUNBUFFERED=1 \
 
 WORKDIR /app/Backend
 
-# Python dependencies (requirements.txt does not pin Playwright, so install it
-# explicitly, then fetch Chromium plus its system libraries via --with-deps).
+# Python dependencies, then Chromium plus its system libraries via --with-deps.
 COPY Backend/backend/requirements.txt backend/requirements.txt
 RUN python -m pip install -r backend/requirements.txt \
-    && python -m pip install playwright \
     && playwright install --with-deps chromium
 
 # Application code (downloader.py at Backend/, the FastAPI package at backend/).

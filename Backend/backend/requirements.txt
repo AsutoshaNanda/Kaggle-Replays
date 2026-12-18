@@ -1,6 +1,9 @@
 # Kaggle Replay Analytics — backend dependencies (pinned to installed versions)
 # Install with:  python -m pip install -r backend/requirements.txt
-# (playwright is shared with Phase 1 and assumed already installed.)
+# Then get the browser: python -m playwright install chromium
+
+# --- Kaggle browser session (used by downloader.py and login.py) ---
+playwright==1.66.1
 
 # --- Web framework ---
 fastapi==0.136.3
