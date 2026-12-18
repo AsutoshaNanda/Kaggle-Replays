@@ -8,6 +8,11 @@ ENV PYTHONUNBUFFERED=1 \
 
 WORKDIR /app/Backend
 
+# Playwright's bundled Node.js needs libatomic, which the slim image leaves out.
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends libatomic1 \
+    && rm -rf /var/lib/apt/lists/*
+
 # Python dependencies, then Chromium plus its system libraries via --with-deps.
 COPY Backend/backend/requirements.txt backend/requirements.txt
 RUN python -m pip install -r backend/requirements.txt \
